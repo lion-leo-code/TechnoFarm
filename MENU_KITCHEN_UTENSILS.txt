@@ -1,0 +1,3 @@
+SR	ITEM				PRICE (Rs.  )
+1	Silver cutlery set			2500
+2	10 x Ceramic dish set			5500

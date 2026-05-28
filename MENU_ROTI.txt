@@ -1,0 +1,9 @@
+SR	ITEM				PRICE (Rs.  )
+1	Plain Roti			10
+2	Butter Roti			15
+3	Stuffed Roti			25
+4	Plain Naan			30
+5	Garlic Naan			40
+6	Cheese Naan			60
+7	Lachha Paratha			45
+8	Pudina (Mint) Paratha			45

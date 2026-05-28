@@ -1,0 +1,6 @@
+SR	ITEM				PRICE (Rs.  )
+1	Blender			2000
+2	Dishwasher			35000
+3	Chimney			7000
+4	Water Purifier			8000
+5	Roomba			30000

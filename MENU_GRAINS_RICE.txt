@@ -1,0 +1,4 @@
+SR	ITEM				PRICE (Rs.  )
+1	Basmati Rice - 500gm			50
+2	White Rice - 500gm			87
+3	Brown Rice - 500gm			132

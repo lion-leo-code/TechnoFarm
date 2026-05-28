@@ -1,0 +1,4 @@
+SR	ITEM				PRICE (Rs.  )
+1	Curd - 250gm			50
+2	Paneer - 250gm			100
+3	Milk - 500ml			30

@@ -1,0 +1,4 @@
+SR	ITEM				PRICE (Rs.  )
+1	Tomato Ketchup - 900gm			216
+2	Salad Dressing - 500gm			155
+3	Others			-

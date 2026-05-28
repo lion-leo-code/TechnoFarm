@@ -1,0 +1,3 @@
+SR	ITEM				PRICE (Rs.  )
+1	Felt			15000-20000
+2	Leather			20000-25000

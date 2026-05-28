@@ -1,0 +1,11 @@
+SR	ITEM				PRICE (Rs.  )
+1	Pineapple Upside-Down			110
+2	Chocolate Ice-Cream			110
+3	Chocolate Walnut Brownie			90
+4	Chocolate Doughnut			90
+5	Blueberry Cheese-cake			200
+6	Mocha Mud-Pie			90
+7	Black Forest			90
+8	Choco-lava Cake			80
+9	Chocolate Soufflé			500
+10	Banoffe Pie			200

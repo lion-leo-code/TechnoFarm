@@ -1,0 +1,12 @@
+SR	ITEM				PRICE (Rs.  )
+1	Shahi Paneer			180
+2	Navratan Korma			180
+3	Kadahi Paneer			150
+4	Malai Kofta			140
+5	Kadahi Vegetable			140
+6	Boondi Raita			140
+7	Shabnam Curry			150
+8	Makai Corn Palak			150
+9	Veg Pulao			110
+10	Kashmiri Pulao			140
+11	Stuffed Kulcha			60

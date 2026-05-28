@@ -1,0 +1,3 @@
+SR	ITEM				PRICE (Rs.  )
+1	Packaged Food			15
+2	Drinks			-

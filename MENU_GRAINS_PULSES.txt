@@ -1,0 +1,4 @@
+SR	ITEM				PRICE (Rs.  )
+1	Masoor Dal - 500gm			80
+2	Urad Dal - 500gm			56
+3	Rajma/Chhole - 500gm			100

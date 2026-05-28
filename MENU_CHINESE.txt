@@ -1,0 +1,13 @@
+SR	ITEM				PRICE (Rs.  )
+1	Schezwan Fried Rice			240
+2	Schezwan Chicken			280
+3	Chilly Chicken			280
+4	Chicken Noodle			210
+5	Veg. Hakka Noodle			210
+6	Chicken Manchurian			190
+7	Paneer Manchurian			190
+8	Chilly Paneer			190
+9	Shanghai Fried Rice			240
+10	Veg. Fried Rice			210
+11	Chicken Fried Rice			210
+12	Kimchi Rice Veg.			210

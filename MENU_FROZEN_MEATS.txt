@@ -1,0 +1,4 @@
+SR	ITEM				PRICE (Rs.  )
+1	Chicken - 200gm			200
+2	Fish - 200gm			250
+3	Lamb - 200gm			300

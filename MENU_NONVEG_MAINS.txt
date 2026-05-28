@@ -1,0 +1,13 @@
+SR	ITEM				PRICE (Rs.  )
+1	Chicken Tikka Masala			180
+2	Chicken Tikka Labadar			180
+3	Chicken Bharta			150
+4	Kadahi Chicken			160
+5	Mughlai Chicken			160
+6	Murg Navratan Korma			160
+7	Chicken Do Pyaza			170
+8	Murg Masallam			170
+9	Mutton Rogan Josh			190
+10	Prawn Malai Curry			190
+11	Fish Sarsowala			140
+12	Fish Dhaniawala			160

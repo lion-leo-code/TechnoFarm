@@ -1,0 +1,3 @@
+SR	ITEM				PRICE (Rs.  )
+1	Aerated Drinks - 100ml			20
+2	Other Drinks - 100ml			30
